@@ -1145,7 +1145,8 @@
         "atlri",
         "aaltri",
         "alrti",
-        "ltri"
+        "ltri",
+        "altir"
     ],
     "altrimenti": [
         "altriemnti",
@@ -1156,7 +1157,8 @@
         "altrimneti",
         "altrimejti",
         "altirmenti",
-        "latirmenti"
+        "latirmenti",
+        "alrimenti"
     ],
     "altro": [
         "alotr",
@@ -2638,6 +2640,9 @@
     ],
     "baccal\u00e0": [
         "baccala"
+    ],
+    "backend": [
+        "backedn"
     ],
     "balle": [
         "balel",
@@ -4848,7 +4853,8 @@
         "comnque",
         "comuque",
         "cominque",
-        "cmunque"
+        "cmunque",
+        "ocmunque"
     ],
     "con": [
         "ocn",
@@ -8142,6 +8148,9 @@
     ],
     "estemporaneit\u00e0": [
         "estemporaneita"
+    ],
+    "estenderlo": [
+        "esntederlo"
     ],
     "estensibilit\u00e0": [
         "estensibilita"
@@ -11994,6 +12003,9 @@
     ],
     "intensit\u00e0": [
         "intensita"
+    ],
+    "intensive": [
+        "intesnive"
     ],
     "intensivit\u00e0": [
         "intensivita"
@@ -19362,7 +19374,8 @@
         "quelo",
         "quallo",
         "euqllo",
-        "qullo"
+        "qullo",
+        "qello"
     ],
     "questa": [
         "qeusta",
@@ -22233,6 +22246,9 @@
     "scontrosit\u00e0": [
         "scontrosita"
     ],
+    "scopri": [
+        "scpri"
+    ],
     "scoprire": [
         "scroprire",
         "socprire",
@@ -22735,6 +22751,9 @@
         "esntiamo",
         "seentiamo",
         "senitamo"
+    ],
+    "sentiamoci": [
+        "senriamoci"
     ],
     "sentimentalit\u00e0": [
         "sentimentalita"
@@ -24051,6 +24070,9 @@
     "stabilit\u00e0": [
         "stabilita"
     ],
+    "stacchiamo": [
+        "stachciamo"
+    ],
     "stagionalit\u00e0": [
         "stagionalita"
     ],
@@ -24235,7 +24257,8 @@
         "stiao",
         "staimo",
         "sttiamo",
-        "stiaom"
+        "stiaom",
+        "styiamo"
     ],
     "stimabilit\u00e0": [
         "stimabilita"
@@ -24306,6 +24329,9 @@
         "sstraniero",
         "strainero",
         "straneiro"
+    ],
+    "straordinaria": [
+        "starordinaria"
     ],
     "straordinarie": [
         "straordinare",
@@ -25271,6 +25297,9 @@
         "tgolierei",
         "togglierei"
     ],
+    "token": [
+        "otken"
+    ],
     "tolgo": [
         "toglo",
         "tlogo",
@@ -25682,6 +25711,9 @@
         "rtovi",
         "troiv",
         "troovi"
+    ],
+    "troviamo": [
+        "torviamo"
     ],
     "truciolabilit\u00e0": [
         "truciolabilita"
@@ -26747,6 +26779,9 @@
     ],
     "viviparit\u00e0": [
         "viviparita"
+    ],
+    "vivono": [
+        "ivvono"
     ],
     "vivr\u00e0": [
         "vivra"
