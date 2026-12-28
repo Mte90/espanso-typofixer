@@ -629,7 +629,8 @@
         "aggiorare",
         "aggiornre",
         "agigoranre",
-        "aggironare"
+        "aggironare",
+        "aggionare"
     ],
     "aggiornata": [
         "agigornata",
@@ -1158,7 +1159,8 @@
         "altrimejti",
         "altirmenti",
         "latirmenti",
-        "alrimenti"
+        "alrimenti",
+        "altrmenti"
     ],
     "altro": [
         "alotr",
@@ -1549,7 +1551,8 @@
         "azni",
         "aanzi",
         "abzi",
-        "aniz"
+        "aniz",
+        "azi"
     ],
     "anzianit\u00e0": [
         "anzianita"
@@ -1686,6 +1689,9 @@
         "appofittiamo",
         "apporfittiamo",
         "apprfoittiamo"
+    ],
+    "approfondendo": [
+        "approdfondendo"
     ],
     "approfondisco": [
         "aprofondisco",
@@ -2090,6 +2096,9 @@
         "assilil",
         "asslili"
     ],
+    "assistere": [
+        "assitere"
+    ],
     "associativit\u00e0": [
         "associativita"
     ],
@@ -2227,7 +2236,8 @@
         "aattivare",
         "atitvare",
         "attiare",
-        "attivaer"
+        "attivaer",
+        "attivzre"
     ],
     "attivarlo": [
         "attiarlo",
@@ -2514,6 +2524,9 @@
         "acete",
         "aveet",
         "avtee"
+    ],
+    "aveva": [
+        "avevz"
     ],
     "avevamo": [
         "avevao",
@@ -4190,6 +4203,9 @@
         "cincidenze",
         "coicnidenze",
         "coincdienze"
+    ],
+    "coincidere": [
+        "coicidere"
     ],
     "coinquilina": [
         "coinquila",
@@ -8602,7 +8618,8 @@
         "afstidio",
         "faastidio",
         "fasidio",
-        "fasitdio"
+        "fasitdio",
+        "fatsidio"
     ],
     "fastidiosit\u00e0": [
         "fastidiosita"
@@ -12881,6 +12898,9 @@
         "laaureato",
         "larueato",
         "lauerato"
+    ],
+    "lavanderia": [
+        "lavadenria"
     ],
     "lavatrice": [
         "lvatrice",
@@ -21471,6 +21491,9 @@
         "riscire",
         "riucsire"
     ],
+    "riuscita": [
+        "riuscta"
+    ],
     "riusciti": [
         "riusxciti",
         "ruisciti",
@@ -24944,6 +24967,9 @@
         "taartaruga",
         "taratruga"
     ],
+    "task": [
+        "atsk"
+    ],
     "tassabilit\u00e0": [
         "tassabilita"
     ],
@@ -27026,7 +27052,8 @@
         "borrei",
         "vorei",
         "ovrrei",
-        "vrorei"
+        "vrorei",
+        "vorri"
     ],
     "vorr\u00e0": [
         "virr\u00e0",
