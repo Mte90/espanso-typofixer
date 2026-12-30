@@ -31,7 +31,9 @@ The [tools](https://github.com/Mte90/espanso-typofixer/tree/master/tools) folder
 
 ## How generate a Espanso package
 
-The [generator.py](https://github.com/Mte90/espanso-typofixer/blob/master/generator.py) script generate the `.yml` files for the various languages (for dependencies check the `requirements.txt` file).
+Run `python generator.py` from the repository root with the dependencies in [requirements.txt](requirements.txt) installed. This generates each language's `package.yml` and updates the word and typo counts in this README.
+
+To prepare a release, add `--manifest LANG VERSION` for each language you want to publish. Use `en`, `es`, `fr` or `it` and a version in `X.Y.Z` format. Each requested language gets an `_manifest.yml` next to its `package.yml`, with the specified version and the number of words in the description. Other manifests are left untouched.
 
 # Story
 
